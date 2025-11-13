@@ -1,0 +1,19 @@
+.app{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  text-align: center;
+  color: #333;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: #fff;
+  
+  
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
